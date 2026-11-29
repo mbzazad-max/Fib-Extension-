@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29 01:14 UTC",
- "checked_at": 1795914874,
+ "generated": "2026-11-29 01:32 UTC",
+ "checked_at": 1795915964,
  "series": [
   {
    "id": "btc_d",
@@ -12,8 +12,7 @@
    "period_s": 86400,
    "rows": 3391,
    "last_close": 1795910400,
-   "built_from": 1795824000,
-   "status": "pullback"
+   "built_from": 1795824000
   },
   {
    "id": "btc_4h",
@@ -25,8 +24,7 @@
    "period_s": 14400,
    "rows": 20329,
    "last_close": 1795910400,
-   "built_from": 1795896000,
-   "status": "pullback"
+   "built_from": 1795896000
   },
   {
    "id": "eth_d",
@@ -38,8 +36,7 @@
    "period_s": 86400,
    "rows": 3391,
    "last_close": 1795910400,
-   "built_from": 1795824000,
-   "status": "early_watch"
+   "built_from": 1795824000
   },
   {
    "id": "eth_4h",
@@ -51,8 +48,7 @@
    "period_s": 14400,
    "rows": 20329,
    "last_close": 1795910400,
-   "built_from": 1795896000,
-   "status": "pullback"
+   "built_from": 1795896000
   },
   {
    "id": "sol_d",
@@ -64,8 +60,7 @@
    "period_s": 86400,
    "rows": 2301,
    "last_close": 1795910400,
-   "built_from": 1795824000,
-   "status": "rallying"
+   "built_from": 1795824000
   },
   {
    "id": "sol_4h",
@@ -77,8 +72,7 @@
    "period_s": 14400,
    "rows": 13805,
    "last_close": 1795910400,
-   "built_from": 1795896000,
-   "status": "pullback"
+   "built_from": 1795896000
   },
   {
    "id": "bnb_d",
@@ -90,8 +84,7 @@
    "period_s": 86400,
    "rows": 3310,
    "last_close": 1795910400,
-   "built_from": 1795824000,
-   "status": "pullback"
+   "built_from": 1795824000
   },
   {
    "id": "bnb_4h",
@@ -103,8 +96,7 @@
    "period_s": 14400,
    "rows": 19844,
    "last_close": 1795910400,
-   "built_from": 1795896000,
-   "status": "early_watch"
+   "built_from": 1795896000
   },
   {
    "id": "usdtd_d",
@@ -114,9 +106,10 @@
    "series": "tv/CRYPTOCAP_USDT.D/1D",
    "source": "TradingView via Market-Data",
    "period_s": 86400,
-   "rows": 4283,
-   "last_close": 1795824000,
-   "built_from": 1795737600
+   "rows": 4284,
+   "last_close": 1795910400,
+   "built_from": 1795824000,
+   "status": "rallying"
   },
   {
    "id": "usdtd_4h",
@@ -126,11 +119,12 @@
    "series": "tv/CRYPTOCAP_USDT.D/4H",
    "source": "TradingView via Market-Data",
    "period_s": 14400,
-   "rows": 6373,
-   "last_close": 1795838400,
-   "built_from": 1795824000
+   "rows": 6378,
+   "last_close": 1795910400,
+   "built_from": 1795896000,
+   "status": "pullback"
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: BTC Daily 2026-11-28 (Pullback forming); BTC 4H 2026-11-28 20:00 (Pullback forming); ETH Daily 2026-11-28 (Early rejection watch); ETH 4H 2026-11-28 20:00 (Pullback forming); SOL Daily 2026-11-28 (Rally under way); SOL 4H 2026-11-28 20:00 (Pullback forming); BNB Daily 2026-11-28 (Pullback forming); BNB 4H 2026-11-28 20:00 (Early rejection watch)."
+ "last_result": "Rebuilt: USDT.D Daily 2026-11-28 (Rally under way); USDT.D 4H 2026-11-28 20:00 (Pullback forming)."
 }
