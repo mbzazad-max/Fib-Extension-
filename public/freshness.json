@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01 22:33 UTC",
- "checked_at": 1796164385,
+ "generated": "2026-12-01 23:18 UTC",
+ "checked_at": 1796167111,
  "series": [
   {
    "id": "btc_d",
@@ -118,12 +118,12 @@
    "series": "tv/CRYPTOCAP_USDT.D/4H",
    "source": "TradingView via Market-Data",
    "period_s": 14400,
-   "rows": 6392,
-   "last_close": 1796112000,
-   "built_from": 1796097600,
+   "rows": 6395,
+   "last_close": 1796155200,
+   "built_from": 1796140800,
    "status": "in_zone"
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: USDT.D 4H 2026-12-01 04:00 (Inside target zone)."
+ "last_result": "Rebuilt: USDT.D 4H 2026-12-01 16:00 (Inside target zone)."
 }
