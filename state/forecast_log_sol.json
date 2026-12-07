@@ -72,7 +72,7 @@
   {
    "key": "2026-12-04|2026-12-04|2026-12-05",
    "opened": "2026-12-05",
-   "state": "open",
+   "state": "invalidated",
    "a": "2026-12-04",
    "b": "2026-12-04",
    "c": "2026-12-05",
@@ -85,7 +85,11 @@
     65,
     74
    ],
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-05",
+   "max_high": 63,
+   "zone_touched": false,
+   "closed": "2026-12-06",
+   "reason": "Price broke below A"
   }
  ]
 }
