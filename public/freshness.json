@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11 00:18 UTC",
- "checked_at": 1796948339,
+ "generated": "2026-12-11 14:57 UTC",
+ "checked_at": 1797001072,
  "series": [
   {
    "id": "btc_d",
@@ -10,9 +10,10 @@
    "series": "binance/BTCUSDT/1D",
    "source": "Binance spot via Market-Data",
    "period_s": 86400,
-   "rows": 3402,
-   "last_close": 1796860800,
-   "built_from": 1796774400
+   "rows": 3403,
+   "last_close": 1796947200,
+   "built_from": 1796860800,
+   "status": "broken"
   },
   {
    "id": "btc_4h",
@@ -22,9 +23,10 @@
    "series": "binance/BTCUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20400,
-   "last_close": 1796932800,
-   "built_from": 1796918400
+   "rows": 20404,
+   "last_close": 1796990400,
+   "built_from": 1796976000,
+   "status": "pullback"
   },
   {
    "id": "eth_d",
@@ -34,9 +36,10 @@
    "series": "binance/ETHUSDT/1D",
    "source": "Binance spot via Market-Data",
    "period_s": 86400,
-   "rows": 3402,
-   "last_close": 1796860800,
-   "built_from": 1796774400
+   "rows": 3403,
+   "last_close": 1796947200,
+   "built_from": 1796860800,
+   "status": "broken"
   },
   {
    "id": "eth_4h",
@@ -46,9 +49,10 @@
    "series": "binance/ETHUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20400,
-   "last_close": 1796932800,
-   "built_from": 1796918400
+   "rows": 20404,
+   "last_close": 1796990400,
+   "built_from": 1796976000,
+   "status": "pullback"
   },
   {
    "id": "sol_d",
@@ -58,9 +62,10 @@
    "series": "binance/SOLUSDT/1D",
    "source": "Binance spot via Market-Data",
    "period_s": 86400,
-   "rows": 2312,
-   "last_close": 1796860800,
-   "built_from": 1796774400
+   "rows": 2313,
+   "last_close": 1796947200,
+   "built_from": 1796860800,
+   "status": "broken"
   },
   {
    "id": "sol_4h",
@@ -70,9 +75,10 @@
    "series": "binance/SOLUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 13876,
-   "last_close": 1796932800,
-   "built_from": 1796918400
+   "rows": 13880,
+   "last_close": 1796990400,
+   "built_from": 1796976000,
+   "status": "broken"
   },
   {
    "id": "bnb_d",
@@ -82,9 +88,10 @@
    "series": "binance/BNBUSDT/1D",
    "source": "Binance spot via Market-Data",
    "period_s": 86400,
-   "rows": 3321,
-   "last_close": 1796860800,
-   "built_from": 1796774400
+   "rows": 3322,
+   "last_close": 1796947200,
+   "built_from": 1796860800,
+   "status": "broken"
   },
   {
    "id": "bnb_4h",
@@ -94,9 +101,10 @@
    "series": "binance/BNBUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 19915,
-   "last_close": 1796932800,
-   "built_from": 1796918400
+   "rows": 19919,
+   "last_close": 1796990400,
+   "built_from": 1796976000,
+   "status": "broken"
   },
   {
    "id": "usdtd_d",
@@ -108,8 +116,7 @@
    "period_s": 86400,
    "rows": 4296,
    "last_close": 1796947200,
-   "built_from": 1796860800,
-   "status": "pullback"
+   "built_from": 1796860800
   },
   {
    "id": "usdtd_4h",
@@ -121,10 +128,9 @@
    "period_s": 14400,
    "rows": 6450,
    "last_close": 1796947200,
-   "built_from": 1796932800,
-   "status": "broken"
+   "built_from": 1796932800
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: USDT.D Daily 2026-12-10 (Pullback forming); USDT.D 4H 2026-12-10 20:00 (Structure broken)."
+ "last_result": "Rebuilt: BTC Daily 2026-12-10 (Structure broken); BTC 4H 2026-12-11 08:00 (Pullback forming); ETH Daily 2026-12-10 (Structure broken); ETH 4H 2026-12-11 08:00 (Pullback forming); SOL Daily 2026-12-10 (Structure broken); SOL 4H 2026-12-11 08:00 (Structure broken); BNB Daily 2026-12-10 (Structure broken); BNB 4H 2026-12-11 08:00 (Structure broken)."
 }
