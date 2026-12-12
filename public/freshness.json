@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11 16:09 UTC",
- "checked_at": 1797005365,
+ "generated": "2026-12-12 00:19 UTC",
+ "checked_at": 1797034751,
  "series": [
   {
    "id": "btc_d",
@@ -106,9 +106,10 @@
    "series": "tv/CRYPTOCAP_USDT.D/1D",
    "source": "TradingView via Market-Data",
    "period_s": 86400,
-   "rows": 4296,
-   "last_close": 1796947200,
-   "built_from": 1796860800
+   "rows": 4297,
+   "last_close": 1797033600,
+   "built_from": 1796947200,
+   "status": "pullback"
   },
   {
    "id": "usdtd_4h",
@@ -118,12 +119,12 @@
    "series": "tv/CRYPTOCAP_USDT.D/4H",
    "source": "TradingView via Market-Data",
    "period_s": 14400,
-   "rows": 6454,
-   "last_close": 1797004800,
-   "built_from": 1796990400,
+   "rows": 6456,
+   "last_close": 1797033600,
+   "built_from": 1797019200,
    "status": "broken"
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: USDT.D 4H 2026-12-11 12:00 (Structure broken)."
+ "last_result": "Rebuilt: USDT.D Daily 2026-12-11 (Pullback forming); USDT.D 4H 2026-12-11 20:00 (Structure broken)."
 }
