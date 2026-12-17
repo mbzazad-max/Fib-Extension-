@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17 16:09 UTC",
- "checked_at": 1797523782,
+ "generated": "2026-12-17 20:09 UTC",
+ "checked_at": 1797538165,
  "series": [
   {
    "id": "btc_d",
@@ -22,9 +22,9 @@
    "series": "binance/BTCUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20441,
-   "last_close": 1797523200,
-   "built_from": 1797508800,
+   "rows": 20442,
+   "last_close": 1797537600,
+   "built_from": 1797523200,
    "status": "broken"
   },
   {
@@ -47,9 +47,9 @@
    "series": "binance/ETHUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20441,
-   "last_close": 1797523200,
-   "built_from": 1797508800,
+   "rows": 20442,
+   "last_close": 1797537600,
+   "built_from": 1797523200,
    "status": "broken"
   },
   {
@@ -72,9 +72,9 @@
    "series": "binance/SOLUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 13917,
-   "last_close": 1797523200,
-   "built_from": 1797508800,
+   "rows": 13918,
+   "last_close": 1797537600,
+   "built_from": 1797523200,
    "status": "broken"
   },
   {
@@ -97,9 +97,9 @@
    "series": "binance/BNBUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 19956,
-   "last_close": 1797523200,
-   "built_from": 1797508800,
+   "rows": 19957,
+   "last_close": 1797537600,
+   "built_from": 1797523200,
    "status": "broken"
   },
   {
@@ -124,10 +124,9 @@
    "period_s": 14400,
    "rows": 6490,
    "last_close": 1797523200,
-   "built_from": 1797508800,
-   "status": "pullback"
+   "built_from": 1797508800
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: BTC 4H 2026-12-17 12:00 (Structure broken); ETH 4H 2026-12-17 12:00 (Structure broken); SOL 4H 2026-12-17 12:00 (Structure broken); BNB 4H 2026-12-17 12:00 (Structure broken); USDT.D 4H 2026-12-17 12:00 (Pullback forming)."
+ "last_result": "Rebuilt: BTC 4H 2026-12-17 16:00 (Structure broken); ETH 4H 2026-12-17 16:00 (Structure broken); SOL 4H 2026-12-17 16:00 (Structure broken); BNB 4H 2026-12-17 16:00 (Structure broken)."
 }
