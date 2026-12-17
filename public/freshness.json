@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17 12:09 UTC",
- "checked_at": 1797509363,
+ "generated": "2026-12-17 16:09 UTC",
+ "checked_at": 1797523782,
  "series": [
   {
    "id": "btc_d",
@@ -22,9 +22,9 @@
    "series": "binance/BTCUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20440,
-   "last_close": 1797508800,
-   "built_from": 1797494400,
+   "rows": 20441,
+   "last_close": 1797523200,
+   "built_from": 1797508800,
    "status": "broken"
   },
   {
@@ -47,9 +47,9 @@
    "series": "binance/ETHUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20440,
-   "last_close": 1797508800,
-   "built_from": 1797494400,
+   "rows": 20441,
+   "last_close": 1797523200,
+   "built_from": 1797508800,
    "status": "broken"
   },
   {
@@ -72,9 +72,9 @@
    "series": "binance/SOLUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 13916,
-   "last_close": 1797508800,
-   "built_from": 1797494400,
+   "rows": 13917,
+   "last_close": 1797523200,
+   "built_from": 1797508800,
    "status": "broken"
   },
   {
@@ -97,9 +97,9 @@
    "series": "binance/BNBUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 19955,
-   "last_close": 1797508800,
-   "built_from": 1797494400,
+   "rows": 19956,
+   "last_close": 1797523200,
+   "built_from": 1797508800,
    "status": "broken"
   },
   {
@@ -122,11 +122,12 @@
    "series": "tv/CRYPTOCAP_USDT.D/4H",
    "source": "TradingView via Market-Data",
    "period_s": 14400,
-   "rows": 6486,
-   "last_close": 1797465600,
-   "built_from": 1797451200
+   "rows": 6490,
+   "last_close": 1797523200,
+   "built_from": 1797508800,
+   "status": "pullback"
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: BTC 4H 2026-12-17 08:00 (Structure broken); ETH 4H 2026-12-17 08:00 (Structure broken); SOL 4H 2026-12-17 08:00 (Structure broken); BNB 4H 2026-12-17 08:00 (Structure broken)."
+ "last_result": "Rebuilt: BTC 4H 2026-12-17 12:00 (Structure broken); ETH 4H 2026-12-17 12:00 (Structure broken); SOL 4H 2026-12-17 12:00 (Structure broken); BNB 4H 2026-12-17 12:00 (Structure broken); USDT.D 4H 2026-12-17 12:00 (Pullback forming)."
 }
