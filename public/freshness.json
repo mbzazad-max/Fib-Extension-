@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17 00:19 UTC",
- "checked_at": 1797466762,
+ "generated": "2026-12-17 04:09 UTC",
+ "checked_at": 1797480565,
  "series": [
   {
    "id": "btc_d",
@@ -22,9 +22,10 @@
    "series": "binance/BTCUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20437,
-   "last_close": 1797465600,
-   "built_from": 1797451200
+   "rows": 20438,
+   "last_close": 1797480000,
+   "built_from": 1797465600,
+   "status": "broken"
   },
   {
    "id": "eth_d",
@@ -46,9 +47,10 @@
    "series": "binance/ETHUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20437,
-   "last_close": 1797465600,
-   "built_from": 1797451200
+   "rows": 20438,
+   "last_close": 1797480000,
+   "built_from": 1797465600,
+   "status": "broken"
   },
   {
    "id": "sol_d",
@@ -70,9 +72,10 @@
    "series": "binance/SOLUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 13913,
-   "last_close": 1797465600,
-   "built_from": 1797451200
+   "rows": 13914,
+   "last_close": 1797480000,
+   "built_from": 1797465600,
+   "status": "broken"
   },
   {
    "id": "bnb_d",
@@ -94,9 +97,10 @@
    "series": "binance/BNBUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 19952,
-   "last_close": 1797465600,
-   "built_from": 1797451200
+   "rows": 19953,
+   "last_close": 1797480000,
+   "built_from": 1797465600,
+   "status": "broken"
   },
   {
    "id": "usdtd_d",
@@ -108,8 +112,7 @@
    "period_s": 86400,
    "rows": 4302,
    "last_close": 1797465600,
-   "built_from": 1797379200,
-   "status": "rallying"
+   "built_from": 1797379200
   },
   {
    "id": "usdtd_4h",
@@ -121,10 +124,9 @@
    "period_s": 14400,
    "rows": 6486,
    "last_close": 1797465600,
-   "built_from": 1797451200,
-   "status": "broken"
+   "built_from": 1797451200
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: USDT.D Daily 2026-12-16 (Rally under way); USDT.D 4H 2026-12-16 20:00 (Structure broken)."
+ "last_result": "Rebuilt: BTC 4H 2026-12-17 00:00 (Structure broken); ETH 4H 2026-12-17 00:00 (Structure broken); SOL 4H 2026-12-17 00:00 (Structure broken); BNB 4H 2026-12-17 00:00 (Structure broken)."
 }
