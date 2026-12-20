@@ -127,7 +127,7 @@
       L.push(one(WK.bottom, true));
     }
     L.forEach((x) => c.append(typeof x === 'string' ? el('p', 'ft-note', x) : x));
-    c.append(el('p', 'ft-note', 'Weekly read = the same rules as the BTC cycle and USDT.D tabs of the BTC & ETH dashboard (closed Monday weeks; updates each Monday 11:00 Sydney).'));
+    c.append(el('p', 'ft-note', 'Weekly read = the same rules as the BTC cycle and USDT.D tabs of the Crypto Dashboard (closed Monday weeks; updates each Monday 11:00 Sydney).'));
     return c;
   }
 
