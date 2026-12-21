@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21 00:19 UTC",
- "checked_at": 1797812363,
+ "generated": "2026-12-21 04:09 UTC",
+ "checked_at": 1797826190,
  "series": [
   {
    "id": "btc_d",
@@ -22,9 +22,10 @@
    "series": "binance/BTCUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20461,
-   "last_close": 1797811200,
-   "built_from": 1797796800
+   "rows": 20462,
+   "last_close": 1797825600,
+   "built_from": 1797811200,
+   "status": "in_zone"
   },
   {
    "id": "eth_d",
@@ -46,9 +47,10 @@
    "series": "binance/ETHUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20461,
-   "last_close": 1797811200,
-   "built_from": 1797796800
+   "rows": 20462,
+   "last_close": 1797825600,
+   "built_from": 1797811200,
+   "status": "pullback"
   },
   {
    "id": "sol_d",
@@ -70,9 +72,10 @@
    "series": "binance/SOLUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 13937,
-   "last_close": 1797811200,
-   "built_from": 1797796800
+   "rows": 13938,
+   "last_close": 1797825600,
+   "built_from": 1797811200,
+   "status": "pullback"
   },
   {
    "id": "bnb_d",
@@ -94,9 +97,10 @@
    "series": "binance/BNBUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 19976,
-   "last_close": 1797811200,
-   "built_from": 1797796800
+   "rows": 19977,
+   "last_close": 1797825600,
+   "built_from": 1797811200,
+   "status": "broken"
   },
   {
    "id": "usdtd_d",
@@ -108,8 +112,7 @@
    "period_s": 86400,
    "rows": 4306,
    "last_close": 1797811200,
-   "built_from": 1797724800,
-   "status": "pullback"
+   "built_from": 1797724800
   },
   {
    "id": "usdtd_4h",
@@ -121,10 +124,9 @@
    "period_s": 14400,
    "rows": 6510,
    "last_close": 1797811200,
-   "built_from": 1797796800,
-   "status": "pullback"
+   "built_from": 1797796800
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: USDT.D Daily 2026-12-20 (Pullback forming); USDT.D 4H 2026-12-20 20:00 (Pullback forming)."
+ "last_result": "Rebuilt: BTC 4H 2026-12-21 00:00 (Inside target zone); ETH 4H 2026-12-21 00:00 (Pullback forming); SOL 4H 2026-12-21 00:00 (Pullback forming); BNB 4H 2026-12-21 00:00 (Structure broken)."
 }
