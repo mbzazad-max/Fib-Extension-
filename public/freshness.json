@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23 16:10 UTC",
- "checked_at": 1798042215,
+ "generated": "2026-12-23 20:09 UTC",
+ "checked_at": 1798056590,
  "series": [
   {
    "id": "btc_d",
@@ -22,9 +22,9 @@
    "series": "binance/BTCUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20477,
-   "last_close": 1798041600,
-   "built_from": 1798027200,
+   "rows": 20478,
+   "last_close": 1798056000,
+   "built_from": 1798041600,
    "status": "pullback"
   },
   {
@@ -47,9 +47,9 @@
    "series": "binance/ETHUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20477,
-   "last_close": 1798041600,
-   "built_from": 1798027200,
+   "rows": 20478,
+   "last_close": 1798056000,
+   "built_from": 1798041600,
    "status": "pullback"
   },
   {
@@ -72,9 +72,9 @@
    "series": "binance/SOLUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 13953,
-   "last_close": 1798041600,
-   "built_from": 1798027200,
+   "rows": 13954,
+   "last_close": 1798056000,
+   "built_from": 1798041600,
    "status": "pullback"
   },
   {
@@ -97,9 +97,9 @@
    "series": "binance/BNBUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 19992,
-   "last_close": 1798041600,
-   "built_from": 1798027200,
+   "rows": 19993,
+   "last_close": 1798056000,
+   "built_from": 1798041600,
    "status": "pullback"
   },
   {
@@ -124,10 +124,9 @@
    "period_s": 14400,
    "rows": 6526,
    "last_close": 1798041600,
-   "built_from": 1798027200,
-   "status": "broken"
+   "built_from": 1798027200
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: BTC 4H 2026-12-23 12:00 (Pullback forming); ETH 4H 2026-12-23 12:00 (Pullback forming); SOL 4H 2026-12-23 12:00 (Pullback forming); BNB 4H 2026-12-23 12:00 (Pullback forming); USDT.D 4H 2026-12-23 12:00 (Structure broken)."
+ "last_result": "Rebuilt: BTC 4H 2026-12-23 16:00 (Pullback forming); ETH 4H 2026-12-23 16:00 (Pullback forming); SOL 4H 2026-12-23 16:00 (Pullback forming); BNB 4H 2026-12-23 16:00 (Pullback forming)."
 }
