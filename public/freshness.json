@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26 12:10 UTC",
- "checked_at": 1798287036,
+ "generated": "2026-12-26 16:10 UTC",
+ "checked_at": 1798301405,
  "series": [
   {
    "id": "btc_d",
@@ -24,8 +24,7 @@
    "period_s": 14400,
    "rows": 20494,
    "last_close": 1798286400,
-   "built_from": 1798272000,
-   "status": "in_zone"
+   "built_from": 1798272000
   },
   {
    "id": "eth_d",
@@ -49,8 +48,7 @@
    "period_s": 14400,
    "rows": 20494,
    "last_close": 1798286400,
-   "built_from": 1798272000,
-   "status": "in_zone"
+   "built_from": 1798272000
   },
   {
    "id": "sol_d",
@@ -74,8 +72,7 @@
    "period_s": 14400,
    "rows": 13970,
    "last_close": 1798286400,
-   "built_from": 1798272000,
-   "status": "in_zone"
+   "built_from": 1798272000
   },
   {
    "id": "bnb_d",
@@ -99,8 +96,7 @@
    "period_s": 14400,
    "rows": 20009,
    "last_close": 1798286400,
-   "built_from": 1798272000,
-   "status": "rallying"
+   "built_from": 1798272000
   },
   {
    "id": "usdtd_d",
@@ -122,11 +118,12 @@
    "series": "tv/CRYPTOCAP_USDT.D/4H",
    "source": "TradingView via Market-Data",
    "period_s": 14400,
-   "rows": 6540,
-   "last_close": 1798243200,
-   "built_from": 1798228800
+   "rows": 6544,
+   "last_close": 1798300800,
+   "built_from": 1798286400,
+   "status": "broken"
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: BTC 4H 2026-12-26 08:00 (Inside target zone); ETH 4H 2026-12-26 08:00 (Inside target zone); SOL 4H 2026-12-26 08:00 (Inside target zone); BNB 4H 2026-12-26 08:00 (Rally under way)."
+ "last_result": "Rebuilt: USDT.D 4H 2026-12-26 12:00 (Structure broken)."
 }
