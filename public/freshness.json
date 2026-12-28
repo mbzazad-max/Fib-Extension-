@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28 04:10 UTC",
- "checked_at": 1798431014,
+ "generated": "2026-12-28 09:09 UTC",
+ "checked_at": 1798448999,
  "series": [
   {
    "id": "btc_d",
@@ -22,10 +22,10 @@
    "series": "binance/BTCUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20504,
-   "last_close": 1798430400,
-   "built_from": 1798416000,
-   "status": "in_zone"
+   "rows": 20505,
+   "last_close": 1798444800,
+   "built_from": 1798430400,
+   "status": "pullback"
   },
   {
    "id": "eth_d",
@@ -47,10 +47,10 @@
    "series": "binance/ETHUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20504,
-   "last_close": 1798430400,
-   "built_from": 1798416000,
-   "status": "in_zone"
+   "rows": 20505,
+   "last_close": 1798444800,
+   "built_from": 1798430400,
+   "status": "pullback"
   },
   {
    "id": "sol_d",
@@ -72,9 +72,9 @@
    "series": "binance/SOLUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 13980,
-   "last_close": 1798430400,
-   "built_from": 1798416000,
+   "rows": 13981,
+   "last_close": 1798444800,
+   "built_from": 1798430400,
    "status": "pullback"
   },
   {
@@ -97,10 +97,10 @@
    "series": "binance/BNBUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20019,
-   "last_close": 1798430400,
-   "built_from": 1798416000,
-   "status": "early_watch"
+   "rows": 20020,
+   "last_close": 1798444800,
+   "built_from": 1798430400,
+   "status": "pullback"
   },
   {
    "id": "usdtd_d",
@@ -128,5 +128,5 @@
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: BTC 4H 2026-12-28 00:00 (Inside target zone); ETH 4H 2026-12-28 00:00 (Inside target zone); SOL 4H 2026-12-28 00:00 (Pullback forming); BNB 4H 2026-12-28 00:00 (Early rejection watch)."
+ "last_result": "Rebuilt: BTC 4H 2026-12-28 04:00 (Pullback forming); ETH 4H 2026-12-28 04:00 (Pullback forming); SOL 4H 2026-12-28 04:00 (Pullback forming); BNB 4H 2026-12-28 04:00 (Pullback forming)."
 }
