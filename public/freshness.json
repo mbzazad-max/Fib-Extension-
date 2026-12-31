@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31 00:20 UTC",
- "checked_at": 1798676451,
+ "generated": "2026-12-31 04:09 UTC",
+ "checked_at": 1798690192,
  "series": [
   {
    "id": "btc_d",
@@ -22,9 +22,10 @@
    "series": "binance/BTCUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20521,
-   "last_close": 1798675200,
-   "built_from": 1798660800
+   "rows": 20522,
+   "last_close": 1798689600,
+   "built_from": 1798675200,
+   "status": "in_zone"
   },
   {
    "id": "eth_d",
@@ -46,9 +47,10 @@
    "series": "binance/ETHUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20521,
-   "last_close": 1798675200,
-   "built_from": 1798660800
+   "rows": 20522,
+   "last_close": 1798689600,
+   "built_from": 1798675200,
+   "status": "in_zone"
   },
   {
    "id": "sol_d",
@@ -70,9 +72,10 @@
    "series": "binance/SOLUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 13997,
-   "last_close": 1798675200,
-   "built_from": 1798660800
+   "rows": 13998,
+   "last_close": 1798689600,
+   "built_from": 1798675200,
+   "status": "in_zone"
   },
   {
    "id": "bnb_d",
@@ -94,9 +97,10 @@
    "series": "binance/BNBUSDT/4H",
    "source": "Binance spot via Market-Data",
    "period_s": 14400,
-   "rows": 20036,
-   "last_close": 1798675200,
-   "built_from": 1798660800
+   "rows": 20037,
+   "last_close": 1798689600,
+   "built_from": 1798675200,
+   "status": "in_zone"
   },
   {
    "id": "usdtd_d",
@@ -108,8 +112,7 @@
    "period_s": 86400,
    "rows": 4316,
    "last_close": 1798675200,
-   "built_from": 1798588800,
-   "status": "broken"
+   "built_from": 1798588800
   },
   {
    "id": "usdtd_4h",
@@ -121,10 +124,9 @@
    "period_s": 14400,
    "rows": 6570,
    "last_close": 1798675200,
-   "built_from": 1798660800,
-   "status": "broken"
+   "built_from": 1798660800
   }
  ],
  "kept": [],
- "last_result": "Rebuilt: USDT.D Daily 2026-12-30 (Structure broken); USDT.D 4H 2026-12-30 20:00 (Structure broken)."
+ "last_result": "Rebuilt: BTC 4H 2026-12-31 00:00 (Inside target zone); ETH 4H 2026-12-31 00:00 (Inside target zone); SOL 4H 2026-12-31 00:00 (Inside target zone); BNB 4H 2026-12-31 00:00 (Inside target zone)."
 }
